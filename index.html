@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taply | تابلي — قاعدة عملاء تابلي (+971 5 فقط)</title>
+    <link rel="icon" type="image/svg+xml" href="./brand/logos/Taply-Icon-Tile.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./brand/brand-assets.css" />
+    <script type="module" crossorigin src="./assets/index-CUJpCH3T.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BOj2RgOY.css">
+  </head>
+  <body>
+    <!-- Taply Cryptographic Password Gate -->
+    <div id="auth-gate" class="auth-gate" role="dialog" aria-modal="true" aria-labelledby="auth-gate-title">
+      <div class="taply-accent-strip" aria-hidden="true"></div>
+      <div class="auth-card" id="auth-card">
+        <div class="auth-brand">
+          <img
+            src="./brand/logos/Taply-Icon-Tile.svg"
+            alt="Taply Icon"
+            class="brand-tile"
+            width="56"
+            height="56"
+          />
+          <span class="brand-lockup auth-lockup">
+            <span dir="ltr" class="brand-en">Tap<em>ly</em></span>
+            <span class="brand-sep">|</span>
+            <span class="brand-ar">تابلي</span>
+          </span>
+        </div>
+
+        <div class="auth-badge">
+          <i data-lucide="shield-check"></i>
+          <span>منطقة خاصة ومحمية · تشفير AES-256</span>
+        </div>
+
+        <h1 id="auth-gate-title" class="auth-title">قاعدة عملاء تابلي</h1>
+        <p class="auth-subtitle">
+          هذه البيانات خاصة وغير متاحة للعامة. أدخل كلمة المرور للوصول إلى قاعدة الشركات المعتمدة (+971 5).
+        </p>
+
+        <form id="auth-gate-form" class="auth-form" autocomplete="off">
+          <div class="gate-input-wrap">
+            <input
+              id="gate-password-input"
+              type="password"
+              inputmode="numeric"
+              dir="ltr"
+              placeholder="••••••"
+              aria-label="كلمة المرور"
+              required
+              autofocus
+            />
+            <button
+              type="button"
+              id="gate-toggle-vis"
+              class="gate-eye-btn"
+              aria-label="إظهار أو إخفاء كلمة المرور"
+              title="إظهار أو إخفاء كلمة المرور"
+            >
+              <i data-lucide="eye" id="gate-eye-icon"></i>
+            </button>
+          </div>
+
+          <div id="gate-error" class="alert-box error hidden" role="alert"></div>
+
+          <button type="submit" id="gate-submit-btn" class="btn btn-orange gate-submit-btn">
+            <i data-lucide="unlock"></i>
+            <span id="gate-submit-label">دخول لقاعدة العملاء</span>
+          </button>
+        </form>
+
+        <div class="brand-signature auth-signature" dir="ltr">
+          <span>taplygm.com</span>
+          <span class="sig-dot">•</span>
+          <span>Support@TaplyGm.com</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="app" class="app-shell is-locked">
+      <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+      <!-- Right-aligned RTL Sidebar (Taply Deep Navy System) -->
+      <aside id="sidebar" class="sidebar">
+        <div class="brand">
+          <img
+            src="./brand/logos/Taply-Icon-Tile.svg"
+            alt="Taply Icon"
+            class="brand-tile"
+            width="46"
+            height="46"
+          />
+          <div class="brand-text">
+            <span class="brand-lockup">
+              <span dir="ltr" class="brand-en">Tap<em>ly</em></span>
+              <span class="brand-sep">|</span>
+              <span class="brand-ar">تابلي</span>
+            </span>
+            <span class="brand-sub">قاعدة عملاء تابلي · +971 5</span>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="التنقل الرئيسي">
+          <button class="nav-item active" data-view="leads">
+            <i data-lucide="table"></i>
+            <span>جدول الشركات (الصفوف)</span>
+            <span id="nav-leads-count" class="nav-badge">0</span>
+          </button>
+          <button class="nav-item" data-view="dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            <span>الإحصائيات والرسوم</span>
+          </button>
+          <button class="nav-item" data-view="sectors">
+            <i data-lucide="layers"></i>
+            <span>ملخص القطاعات</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-section">
+          <div class="sidebar-section-title">إجراءات سريعة</div>
+          <button id="btn-sidebar-add" class="sidebar-action">
+            <i data-lucide="plus-circle"></i>
+            <span>إضافة شركة جديدة</span>
+          </button>
+          <button id="btn-sidebar-batch" class="sidebar-action">
+            <i data-lucide="list-ordered"></i>
+            <span>تحميل بالعدد (1–500...)</span>
+          </button>
+          <button id="btn-sidebar-template" class="sidebar-action">
+            <i data-lucide="file-down"></i>
+            <span>تحميل قالب Excel</span>
+          </button>
+          <button id="btn-sidebar-reset" class="sidebar-action subtle">
+            <i data-lucide="rotate-ccw"></i>
+            <span>إعادة تحميل البيانات</span>
+          </button>
+        </div>
+
+        <div class="sidebar-footer">
+          <button id="btn-open-cloud" class="cloud-status-card">
+            <div class="cloud-dot local" id="cloud-status-dot"></div>
+            <div class="cloud-meta">
+              <strong id="cloud-status-title">حفظ محلي (IndexedDB)</strong>
+              <span id="cloud-status-sub">اضغط للربط السحابي المجاني</span>
+            </div>
+            <i data-lucide="cloud" class="cloud-icon"></i>
+          </button>
+
+          <button id="btn-lock-app" class="theme-toggle lock-btn" title="قفل الموقع وتأمين البيانات">
+            <i data-lucide="lock"></i>
+            <span>قفل الموقع (خروج)</span>
+          </button>
+
+          <button id="btn-theme-toggle" class="theme-toggle" title="تبديل المظهر">
+            <i data-lucide="sun" id="theme-icon"></i>
+            <span id="theme-label">الوضع الفاتح</span>
+          </button>
+
+          <div class="brand-signature" dir="ltr">
+            <span>taplygm.com</span>
+            <span class="sig-dot">•</span>
+            <span>Support@TaplyGm.com</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Area -->
+      <div class="main-wrapper">
+        <div class="taply-accent-strip" aria-hidden="true"></div>
+        <header class="topbar">
+          <div class="topbar-right">
+            <button id="btn-mobile-menu" class="icon-btn mobile-only" aria-label="فتح القائمة">
+              <i data-lucide="menu"></i>
+            </button>
+            <div>
+              <h1 id="page-title" class="page-title">
+                <span dir="ltr" class="title-brand">Tap<em>ly</em></span> | قاعدة عملاء تابلي
+              </h1>
+              <p id="page-subtitle" class="page-subtitle">
+                موبايل إماراتي (+971 5) فقط — يُحذف تلقائياً أي رقم أرضي أو شركة بها بيان واحد ناقص
+              </p>
+            </div>
+          </div>
+
+          <div class="topbar-actions">
+            <div id="top-data-counter" class="top-counter-pill" title="إجمالي الداتا المعتمدة والمكتملة 100%">
+              <i data-lucide="database"></i>
+              <span>إجمالي الداتا:</span>
+              <strong id="top-total-count">0</strong>
+              <span>شركة</span>
+            </div>
+            <button id="btn-import-trigger" class="btn btn-outline" title="استيراد Excel أو CSV">
+              <i data-lucide="upload"></i>
+              <span class="hide-sm">استيراد</span>
+            </button>
+            <input id="import-file-input" type="file" accept=".xlsx,.xls,.csv" hidden />
+            <button id="btn-batch-export" class="btn btn-batch" title="اختيار العدد أو النطاق للتحميل على دفعات (مثل 1 إلى 500 ثم 501 إلى 1000)">
+              <i data-lucide="list-ordered"></i>
+              <span>تحميل بالعدد (1–500)</span>
+            </button>
+            <button id="btn-export-excel" class="btn btn-emerald" title="تصدير الكل بصيغة Excel">
+              <i data-lucide="file-spreadsheet"></i>
+              <span class="hide-sm">تصدير الكل Excel</span>
+            </button>
+            <button id="btn-export-pdf" class="btn btn-cyan" title="تصدير تقرير PDF">
+              <i data-lucide="file-text"></i>
+              <span class="hide-sm">تصدير PDF</span>
+            </button>
+            <button id="btn-add-lead" class="btn btn-orange">
+              <i data-lucide="plus"></i>
+              <span>إضافة شركة</span>
+            </button>
+          </div>
+        </header>
+
+        <main class="content">
+          <!-- View 1 (Default): Streamlined Rows Table -->
+          <section id="view-leads" class="view active">
+            <div class="strict-banner">
+              <div class="strict-banner-main">
+                <i data-lucide="shield-check"></i>
+                <span>
+                  إجمالي الداتا الموجودة: <strong id="banner-total-count">0</strong> شركة مكتملة 100%
+                  <span class="sep">|</span>
+                  المعروض حالياً: <strong id="banner-filtered-count">0</strong> شركة
+                </span>
+              </div>
+              <div class="strict-banner-note">
+                الفلتر الصارم مفعّل: موبايل +971 5 فقط + موقع + إيميل + لينكد إن (الأرضي و 800/600 وأي بيان ناقص ممنوع)
+              </div>
+            </div>
+
+            <div class="card filter-card">
+              <div class="filters-row filters-row-compact">
+                <div class="search-box">
+                  <i data-lucide="search"></i>
+                  <input
+                    id="filter-search"
+                    type="text"
+                    placeholder="ابحث باسم الشركة، الموقع، الموبايل، الإيميل أو لينكد إن..."
+                  />
+                </div>
+
+                <select id="filter-sector" aria-label="تصفية حسب القطاع">
+                  <option value="all">جميع القطاعات</option>
+                </select>
+
+                <select id="filter-email-type" aria-label="نوع الإيميل">
+                  <option value="all">كل الإيميلات</option>
+                  <option value="corporate">إيميل رسمي باسم الدومين</option>
+                  <option value="gmail">بريد Gmail (@gmail.com)</option>
+                </select>
+
+                <select id="filter-linkedin-type" aria-label="نوع لينكد إن">
+                  <option value="all">كل روابط لينكد إن</option>
+                  <option value="company">صفحة شركة (/company/)</option>
+                  <option value="other">صفحات أخرى</option>
+                </select>
+
+                <select id="filter-sort" aria-label="ترتيب النتائج">
+                  <option value="sector">القطاع ثم الاسم</option>
+                  <option value="name_asc">الاسم (أ-ي / A-Z)</option>
+                </select>
+
+                <button
+                  id="btn-reset-filters"
+                  class="btn btn-outline btn-sm"
+                  title="إعادة ضبط خيارات البحث والتصفية (لا يحذف أي بيانات)"
+                >
+                  <i data-lucide="rotate-ccw"></i>
+                  <span>إلغاء الفلتر</span>
+                </button>
+              </div>
+              <div class="filter-meta">
+                <span id="leads-count-summary">عرض 0 من 0 شركة</span>
+                <div class="filter-quick-actions">
+                  <button id="btn-inline-template" class="link-btn">
+                    <i data-lucide="download"></i> قالب Excel للاستيراد
+                  </button>
+                </div>
+              </div>
+
+              <!-- Quick Batch Range Download Bar (1-500, 501-1000, etc.) -->
+              <div class="batch-export-bar" id="inline-batch-bar">
+                <div class="batch-bar-title">
+                  <i data-lucide="layers"></i>
+                  <span>تحميل الداتا بالعدد (دفعات):</span>
+                </div>
+                <div class="batch-bar-controls">
+                  <label class="batch-step-label" for="inline-batch-step">حجم الدفعة:</label>
+                  <select id="inline-batch-step" aria-label="حجم الدفعة">
+                    <option value="100">100 شركة</option>
+                    <option value="250">250 شركة</option>
+                    <option value="500" selected>500 شركة</option>
+                    <option value="1000">1,000 شركة</option>
+                    <option value="2500">2,500 شركة</option>
+                  </select>
+
+                  <select id="inline-batch-select" class="batch-range-select" aria-label="اختر النطاق للتحميل">
+                    <option value="1-500">من 1 إلى 500</option>
+                  </select>
+
+                  <button id="btn-inline-batch-excel" type="button" class="btn btn-emerald btn-sm">
+                    <i data-lucide="download"></i>
+                    <span id="inline-batch-btn-label">تحميل الدفعة Excel</span>
+                  </button>
+
+                  <button id="btn-inline-batch-modal" type="button" class="btn btn-outline btn-sm">
+                    <i data-lucide="sliders-horizontal"></i>
+                    <span>تحديد يدوي (من / إلى) وكل الدفعات</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card table-card">
+              <div class="table-responsive">
+                <table class="leads-table">
+                  <thead>
+                    <tr>
+                      <th style="width:52px; text-align:center;">#</th>
+                      <th>اسم الشركة</th>
+                      <th>القطاع</th>
+                      <th>الويب سايت</th>
+                      <th>الموبايل (+971 5)</th>
+                      <th>الإيميل</th>
+                      <th>لينكد إن</th>
+                      <th style="width:92px;">إجراءات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="leads-table-body"></tbody>
+                </table>
+              </div>
+              <div id="leads-empty-state" class="empty-state hidden">
+                <i data-lucide="search-x"></i>
+                <h3>لا توجد شركات مطابقة للبحث</h3>
+                <p>جرّب تعديل الفلاتر أو أضف شركة مكتملة الـ 4 حقول.</p>
+                <button id="btn-empty-reset" class="btn btn-outline">إلغاء الفلتر</button>
+              </div>
+              <div id="leads-pagination" class="pagination-bar">
+                <div class="pagination-info">
+                  <span id="pagination-range">صفحة 1 من 1</span>
+                  <select id="pagination-size" aria-label="عدد الشركات بالصفحة">
+                    <option value="25">25 / صفحة</option>
+                    <option value="50" selected>50 / صفحة</option>
+                    <option value="100">100 / صفحة</option>
+                    <option value="200">200 / صفحة</option>
+                  </select>
+                </div>
+                <div class="pagination-controls">
+                  <button id="btn-page-first" class="btn btn-outline btn-sm">الأولى</button>
+                  <button id="btn-page-prev" class="btn btn-outline btn-sm">السابق</button>
+                  <button id="btn-page-next" class="btn btn-outline btn-sm">التالي</button>
+                  <button id="btn-page-last" class="btn btn-outline btn-sm">الأخيرة</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- View 2: Analytics Dashboard -->
+          <section id="view-dashboard" class="view">
+            <div id="kpi-grid" class="kpi-grid"></div>
+
+            <div class="charts-grid">
+              <article class="card chart-card">
+                <div class="card-header">
+                  <div>
+                    <h2 class="card-title">توزيع الشركات المكتملة حسب القطاع</h2>
+                    <p class="card-desc">القطاعات التجارية المعتمدة في دبي والإمارات</p>
+                  </div>
+                </div>
+                <div class="chart-wrap">
+                  <canvas id="chart-sectors"></canvas>
+                </div>
+              </article>
+
+              <article class="card chart-card">
+                <div class="card-header">
+                  <div>
+                    <h2 class="card-title">توزيع نوع البريد الإلكتروني</h2>
+                    <p class="card-desc">دومين رسمي مقابل Gmail ومزودي البريد الآخرين</p>
+                  </div>
+                </div>
+                <div class="chart-wrap chart-doughnut">
+                  <canvas id="chart-email-type"></canvas>
+                </div>
+              </article>
+            </div>
+
+            <article class="card chart-card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">أكثر مناطق دبي والإمارات نشاطاً</h2>
+                  <p class="card-desc">أعلى 8 مناطق تحتوي على شركات مكتملة (+971 5 فقط)</p>
+                </div>
+              </div>
+              <div class="chart-wrap">
+                <canvas id="chart-districts"></canvas>
+              </div>
+            </article>
+          </section>
+
+          <!-- View 3: Sectors Deep Dive -->
+          <section id="view-sectors" class="view">
+            <div class="sectors-intro card">
+              <div>
+                <h2 class="card-title">ملخص القطاعات التجارية المعتمدة في دبي والإمارات</h2>
+                <p class="card-desc">
+                  جميع الأرقام أدناه تمثل شركات حقيقية تم التحقق من وجود الـ 4 حقول كاملة في مواقعها الرسمية (موقع + موبايل +971 5 فقط + إيميل + لينكد إن).
+                </p>
+              </div>
+            </div>
+            <div id="sectors-grid" class="sectors-grid"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="drawer-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  </body>
+</html>

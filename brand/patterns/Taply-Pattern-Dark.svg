@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <defs>
+    <pattern id="taplyTile" width="160" height="160" patternUnits="userSpaceOnUse">
+      <g opacity="0.16">
+        <path d="M 32 20 H 44 A 48 48 0 0 1 92 68 V 128 A 12 12 0 0 1 68 128 V 68 A 24 24 0 0 0 44 44 H 32 A 12 12 0 0 1 32 20 Z" fill="none" stroke="#4CC9F0" stroke-width="2.2" transform="translate(4 4) scale(0.45)"/>
+        <path d="M 32 20 H 44 A 48 48 0 0 1 92 68 V 128 A 12 12 0 0 1 68 128 V 68 A 24 24 0 0 0 44 44 H 32 A 12 12 0 0 1 32 20 Z" fill="none" stroke="#4CC9F0" stroke-width="2.2" transform="translate(156 156) scale(-0.45)"/>
+        <circle cx="80" cy="80" r="10" fill="none" stroke="#4CC9F0" stroke-width="1.2"/>
+        <circle cx="80" cy="80" r="24" fill="none" stroke="#4CC9F0" stroke-width="0.9" stroke-dasharray="4 4"/>
+        <path d="M 80 0 V 48 M 80 112 V 160 M 0 80 H 48 M 112 80 H 160" stroke="#4CC9F0" stroke-width="0.9"/>
+      </g>
+      <g opacity="0.13">
+        <path d="M 80 20 H 128 A 12 12 0 0 1 128 44 H 98.99 A 60 60 0 0 0 80 20 Z" fill="none" stroke="#FF7A1A" stroke-width="2.2" transform="translate(4 4) scale(0.45)"/>
+        <circle cx="56.20" cy="34.60" r="5.4" fill="none" stroke="#FF7A1A" stroke-width="2"/>
+        <path d="M 80 20 H 128 A 12 12 0 0 1 128 44 H 98.99 A 60 60 0 0 0 80 20 Z" fill="none" stroke="#FF7A1A" stroke-width="2.2" transform="translate(156 156) scale(-0.45)"/>
+        <circle cx="103.80" cy="125.40" r="5.4" fill="none" stroke="#FF7A1A" stroke-width="2"/>
+        <path d="M 32 20 H 44 A 48 48 0 0 1 92 68 V 128 A 12 12 0 0 1 68 128 V 68 A 24 24 0 0 0 44 44 H 32 A 12 12 0 0 1 32 20 Z" fill="none" stroke="#4CC9F0" stroke-width="1.8" transform="translate(86 4) scale(0.42)"/>
+        <path d="M 32 20 H 44 A 48 48 0 0 1 92 68 V 128 A 12 12 0 0 1 68 128 V 68 A 24 24 0 0 0 44 44 H 32 A 12 12 0 0 1 32 20 Z" fill="none" stroke="#4CC9F0" stroke-width="1.8" transform="translate(74 156) scale(-0.42)"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="640" height="480" fill="#07111F"/>
+  <rect width="640" height="480" fill="url(#taplyTile)"/>
+</svg>

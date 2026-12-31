@@ -1,0 +1,64 @@
+@font-face {
+  font-family: 'Cairo';
+  src: url('./fonts/Cairo-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cairo';
+  src: url('./fonts/Cairo-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cairo';
+  src: url('./fonts/Cairo-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cairo';
+  src: url('./fonts/Cairo-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('./fonts/Manrope-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('./fonts/Manrope-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('./fonts/Manrope-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('./fonts/Manrope-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-display: swap;
+}
+
+html[data-theme='dark'] body,
+body {
+  background-image: url('./patterns/Taply-Pattern-Dark.svg');
+}
+
+html[data-theme='light'] body {
+  background-image: url('./patterns/Taply-Pattern-Light.svg');
+}
+
+.auth-gate {
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(76, 201, 240, 0.14), transparent 42%),
+    radial-gradient(circle at 82% 80%, rgba(255, 122, 26, 0.14), transparent 45%),
+    url('./patterns/Taply-Pattern-Dark.svg');
+}
